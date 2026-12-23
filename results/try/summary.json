@@ -1,0 +1,17 @@
+{
+  "id": "try",
+  "pr": "-",
+  "base": "33a9c58f57225a81d820ebd47bae653264fcbc59",
+  "merged": "33a9c58f57225a81d820ebd47bae653264fcbc59",
+  "b": "caaa3cb5cf66dca197235181e51d8cccbf413707",
+  "p": "caaa3cb5cf66dca197235181e51d8cccbf413707",
+  "outcome": "inconclusive",
+  "exitCode": "2",
+  "mode": "quick",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "51330769476",
+  "attempt": "1",
+  "finished": "2026-12-23T12:22:54Z",
+  "image": "20261214.36.1",
+  "minutes": 1.8
+}
