@@ -4,13 +4,15 @@ version: 1
 app:
   # (hand) build: npm's part and uwsgi's settings from the app's Dockerfile and bootstrap.sh, minus
   # the two things two copies can't share (the stats port and the pid file); OpenTelemetry's
-  # packages from pairrun's guide.
+  # packages from pairrun's guide. The key file: without it each of the two workers makes up its own
+  # key, and a login is only valid in one of them.
   build: >-
     sudo apt-get update -qq && sudo apt-get install -y -qq libpcre2-dev
     && pipx run uv sync --frozen --no-dev
     && pipx run uv pip install opentelemetry-sdk==1.46.2 opentelemetry-exporter-otlp-proto-http==1.46.2 opentelemetry-instrumentation-django==0.67b2 opentelemetry-instrumentation-sqlite3==0.67b2
     && npm ci && npm run build
     && mkdir -p data/favicons data/previews data/assets
+    && echo pairrun-test-key-only-not-secret > data/secretkey.txt
     && .venv/bin/python manage.py collectstatic --noinput
     && sed -e '/^stats/d' -e '/^pidfile/d' -e 's/^module = .*/module = bookmarks.wsgi_pairrun:application/' uwsgi.ini > uwsgi.pairrun.ini
   # (hand) start: the server the app ships with. init took Django's development server.
