@@ -44,3 +44,4 @@ aa33	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae6532
 aa34	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
 try	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	Trial of the setup, quick mode, not counted
 plant-n1	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	Plant: n-plus-one	n-plus-one.patch
+plant-slow	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	Plant: slow-handler	slow-handler.patch

@@ -1,0 +1,12 @@
+diff --git a/bookmarks/views/bookmarks.py b/bookmarks/views/bookmarks.py
+index 4be1660..8a16c26 100644
+--- a/bookmarks/views/bookmarks.py
++++ b/bookmarks/views/bookmarks.py
+@@ -41,6 +41,7 @@ from bookmarks.views import access, contexts, turbo
+ 
+ @login_required
+ def index(request: HttpRequest):
++    __import__("time").sleep(0.1)
+     if request.method == "POST":
+         return search_action(request)
+ 
