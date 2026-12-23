@@ -1,0 +1,13 @@
+diff --git a/bookmarks/views/contexts.py b/bookmarks/views/contexts.py
+index bd793bf..0904751 100644
+--- a/bookmarks/views/contexts.py
++++ b/bookmarks/views/contexts.py
+@@ -211,7 +211,7 @@ class BookmarkListContext:
+         paginator = Paginator(query_set, user_profile.items_per_page)
+         bookmarks_page = paginator.get_page(page_number)
+         # Prefetch related objects, this avoids n+1 queries when accessing fields in templates
+-        models.prefetch_related_objects(bookmarks_page.object_list, "owner", "tags")
++        models.prefetch_related_objects(bookmarks_page.object_list, "owner")
+ 
+         self.items = [
+             BookmarkItem(request_context, bookmark, user, user_profile)
