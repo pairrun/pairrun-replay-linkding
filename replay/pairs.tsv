@@ -1,0 +1,45 @@
+pr1579	1579	3babf3ddfb4b5f3127c5a4d2b00acf50a34afdfc	33a9c58f57225a81d820ebd47bae653264fcbc59	Bump Python to 3.15 and update Docker image versions
+pr1577	1577	adc8f34fc899d47e0a1e21a5043778650d3d4df8	3babf3ddfb4b5f3127c5a4d2b00acf50a34afdfc	Update Python dependencies to latest versions
+pr1488	1488	ce55000004304564a1cc5d254e88d0fe9bfbc991	2ffc8bbec2d4a9d372b291b871ac34d412067dc0	Add SSRF protection for server-side requests
+pr1487	1487	eb98e67d942436b8ad0207dae5fd99a268463a0b	ce55000004304564a1cc5d254e88d0fe9bfbc991	Add CORS support for the REST API
+pr1483	1483	cd454f0ad2131605b86e59a58d3f083545d847f5	998c986757583f6e59f8fa96400e378466377900	Bundle JS and CSS with esbuild
+pr1482	1482	a2c6f426b0b0e54197ea03fd6e32093f8a63ed79	cd454f0ad2131605b86e59a58d3f083545d847f5	Avoid reading assets into memory in full when viewing them in the UI
+pr1481	1481	8c2afb7e2f5a245a842d74c3eb46fa8d2278989a	71d62f48b40a4393a1075d8e239590404c8acb10	Fix custom CSS not working in sandboxed reader view
+pr1480	1480	65813a75404b1319aca8b09700fadc0b15adabaf	8c2afb7e2f5a245a842d74c3eb46fa8d2278989a	Only schedule snapshot tasks when there are pending snapshots
+pr1452	1452	b58a7bb0b8fa68fa2e1d634e0f1e9021c91da885	96c4ef3f330a10f4b84b86cfefd431ae9446d192	Fix tag management not correctly linking to bookmarks page
+pr1447	1447	cc3b8d5c8afcff30feef2269cce4ee7abd98c40f	b58a7bb0b8fa68fa2e1d634e0f1e9021c91da885	Render tag hash character with CSS so it can be hidden
+aa01	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa02	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa03	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa04	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa05	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa06	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa07	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa08	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa09	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa10	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa11	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa12	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa13	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa14	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa15	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa16	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa17	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa18	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa19	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa20	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa21	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa22	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa23	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa24	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa25	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa26	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa27	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa28	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa29	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa30	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa31	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa32	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa33	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+aa34	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	A/A: the newest merged commit against itself
+try	-	33a9c58f57225a81d820ebd47bae653264fcbc59	33a9c58f57225a81d820ebd47bae653264fcbc59	Trial of the setup, quick mode, not counted

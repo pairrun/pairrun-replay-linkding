@@ -1,0 +1,38 @@
+# From `pairrun init --yes` (1.4.0). Changes by hand are marked (hand).
+version: 1
+
+app:
+  # (hand) build: npm's part and uwsgi's settings from the app's Dockerfile and bootstrap.sh, minus
+  # the two things two copies can't share (the stats port and the pid file); OpenTelemetry's
+  # packages from pairrun's guide.
+  build: >-
+    sudo apt-get update -qq && sudo apt-get install -y -qq libpcre2-dev
+    && pipx run uv sync --frozen --no-dev
+    && pipx run uv pip install opentelemetry-sdk==1.46.2 opentelemetry-exporter-otlp-proto-http==1.46.2 opentelemetry-instrumentation-django==0.67b2 opentelemetry-instrumentation-sqlite3==0.67b2
+    && npm ci && npm run build
+    && mkdir -p data/favicons data/previews data/assets
+    && .venv/bin/python manage.py collectstatic --noinput
+    && sed -e '/^stats/d' -e '/^pidfile/d' -e 's/^module = .*/module = bookmarks.wsgi_pairrun:application/' uwsgi.ini > uwsgi.pairrun.ini
+  # (hand) start: the server the app ships with. init took Django's development server.
+  start: LD_DISABLE_BACKGROUND_TASKS=True .venv/bin/uwsgi --lazy-apps --http 127.0.0.1:$PORT uwsgi.pairrun.ini
+  # (hand) no services and database: the app's default is SQLite. init wrote Postgres and a
+  # DATABASE_URL the app doesn't read.
+  ready: /health
+  # (hand) seed: the steps of bootstrap.sh, then bookmarks to show.
+  seed: >-
+    export DJANGO_SETTINGS_MODULE=bookmarks.settings.prod
+    && .venv/bin/python manage.py migrate --noinput
+    && .venv/bin/python manage.py enable_wal
+    && LD_SUPERUSER_NAME=admin LD_SUPERUSER_PASSWORD=pairrun-test-only .venv/bin/python manage.py create_initial_superuser
+    && .venv/bin/python manage.py shell -c "exec(open('perf/pairrun_seed.py').read())"
+
+# (hand)
+auth:
+  setup: perf/login.setup.ts
+
+flows:
+  - perf/home.spec.ts
+  - perf/tags.spec.ts
+  - perf/bookmark.spec.ts
+
+blocking: on
